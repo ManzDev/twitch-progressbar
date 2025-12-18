@@ -1,0 +1,10 @@
+body {
+  background: #171717;
+  color: #fff;
+}
+
+.container {
+  height: 90vh;
+  display: grid;
+  place-items: center start;
+}
